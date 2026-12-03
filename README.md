@@ -5,8 +5,8 @@ repositório só guarda os APKs: o código fica em outro lugar.
 
 ## Instalar
 
-1. No celular, abra a página [Releases](../../releases) e baixe o arquivo `.apk` da
-   versão mais recente.
+1. No celular, abra a página [codenilson.github.io/lavava-apk](https://codenilson.github.io/lavava-apk/) e toque em "Baixar o app" (ou baixe o `.apk` da
+   versão mais recente em [Releases](../../releases)).
 2. Abra o arquivo baixado. Se o Android pedir, permita que o navegador instale apps.
 3. Para atualizar, baixe a versão nova e instale por cima: os dados e as cartas
    reveladas continuam.

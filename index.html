@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAVAVA · O app da Liga Amadora de Valorant</title>
+<meta name="description" content="Ranking, partidas, cartas e estatísticas da LAVAVA no seu celular. Baixe o app para Android.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LAVAVA">
+<meta property="og:title" content="LAVAVA · O app da Liga Amadora de Valorant">
+<meta property="og:description" content="Ranking, partidas, cartas e estatísticas da liga no seu celular. Baixe para Android.">
+<meta property="og:url" content="https://codenilson.github.io/lavava-apk/">
+<meta property="og:image" content="https://codenilson.github.io/lavava-apk/banner.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LAVAVA, Liga Amadora de Valorant: o app chegou, para Android">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1923">
+<link rel="icon" href="img/emblema.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Saira;src:url(fontes/saira_condensed_bold.ttf);font-display:swap}
+@font-face{font-family:Barlow;src:url(fontes/barlow_regular.ttf);font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(fontes/barlow_semibold.ttf);font-display:swap}
+:root{--fundo:#0F1923;--painel:#1B2733;--texto:#ECE8E1;--apoio:#9AA8B3;--marca:#FF4655}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fundo);color:var(--texto);font:17px/1.55 Barlow,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,.botao{font-family:Saira,Impact,sans-serif;letter-spacing:.5px}
+.topo{position:relative;overflow:hidden;min-height:560px;padding:40px 22px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.topo::before{content:"";position:absolute;inset:0;background:url(img/ascent.webp) center/cover;opacity:.3;filter:saturate(.6)}
+.topo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0F1923cc 0%,#0F192388 45%,var(--fundo) 100%)}
+.topo>*{position:relative;z-index:2}
+.marca{display:flex;align-items:center;gap:14px}
+.marca img{width:74px}
+h1{font-size:76px;line-height:1}
+.sub{color:var(--apoio);font-weight:600;font-size:20px;margin-top:4px}
+.botao{display:inline-block;margin-top:26px;background:var(--marca);color:var(--fundo);text-decoration:none;font-size:30px;padding:14px 42px 14px 32px;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%);transition:transform .15s}
+.botao:active{transform:translateY(2px)}
+.nota{color:var(--apoio);font-size:14px;margin-top:10px}
+.agentes{position:relative;z-index:1;height:300px;width:100%;max-width:560px;margin-top:18px}
+.agentes img{position:absolute;bottom:0;height:290px;left:50%;filter:drop-shadow(0 0 24px #0008)}
+.agentes .a1{transform:translateX(-128%);height:250px;opacity:.85}
+.agentes .a2{transform:translateX(-50%);z-index:2}
+.agentes .a3{transform:translateX(28%);height:260px;opacity:.9}
+.faixa{height:8px;background:var(--marca)}
+main{max-width:720px;margin:0 auto;padding:30px 20px 10px}
+h2{font-size:34px;margin:28px 0 14px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.item{background:var(--painel);padding:16px 18px;border-left:4px solid var(--marca)}
+.item h3{font-size:22px}
+.item p{color:var(--apoio);font-size:15px}
+ol{padding-left:22px}
+ol li{margin:8px 0}
+.aviso{background:var(--painel);padding:14px 18px;color:var(--apoio);font-size:15px;margin-top:14px}
+footer{max-width:720px;margin:30px auto 0;padding:20px 20px 40px;color:var(--apoio);font-size:13px;border-top:1px solid var(--painel)}
+footer p{margin:6px 0}
+@media (min-width:760px){h1{font-size:96px}.agentes{height:360px}.agentes img{height:350px}.agentes .a1{height:300px}.agentes .a3{height:315px}}
+@media (prefers-reduced-motion:reduce){.botao{transition:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="marca"><img src="img/emblema.svg" alt=""><h1>LAVAVA</h1></div>
+  <p class="sub">Liga Amadora de Valorant</p>
+  <a class="botao" href="https://github.com/codeNilson/lavava-apk/releases/latest/download/lavava.apk">BAIXAR O APP</a>
+  <p class="nota">Android 10 ou mais novo · grátis, sem login e sem anúncios</p>
+  <div class="agentes" aria-hidden="true">
+    <img class="a1" src="img/omen.webp" alt="">
+    <img class="a2" src="img/jett.webp" alt="">
+    <img class="a3" src="img/reyna.webp" alt="">
+  </div>
+</header>
+<div class="faixa"></div>
+<main>
+  <h2>O que tem no app</h2>
+  <div class="grade">
+    <div class="item"><h3>Ranking</h3><p>A classificação da temporada, com quem subiu e quem caiu no último dia de jogos.</p></div>
+    <div class="item"><h3>Partidas</h3><p>Placar, rounds, economia e o replay das kills no minimapa.</p></div>
+    <div class="item"><h3>Cartas</h3><p>Uma carta por jogador em cada partida. Elas chegam viradas: revele e monte a sua coleção.</p></div>
+    <div class="item"><h3>Estatísticas</h3><p>Recordes, mapas, agentes, armas, duplas e rivalidades da liga.</p></div>
+    <div class="item"><h3>Confronto</h3><p>Escolha dois jogadores e veja quem leva a melhor.</p></div>
+    <div class="item"><h3>Avisos</h3><p>Notificação quando sai uma partida ou um vídeo novo. Funciona sem internet depois do download.</p></div>
+  </div>
+
+  <h2>Como instalar</h2>
+  <ol>
+    <li>No celular, toque em <strong>Baixar o app</strong>.</li>
+    <li>Abra o arquivo <strong>lavava.apk</strong> baixado.</li>
+    <li>Se o Android pedir, permita que o navegador instale apps e confirme.</li>
+  </ol>
+  <p class="aviso">O app não vem da Play Store, por isso o Android pede essa permissão. Quando sair uma versão nova, o próprio app avisa: é só instalar por cima, e as suas cartas continuam.</p>
+</main>
+<footer>
+  <p>O LAVAVA é um projeto de fãs, sem fins comerciais, feito para os jogadores de um campeonato entre amigos. Ele não tem vínculo com a Riot Games e não foi aprovado por ela.</p>
+  <p>LAVAVA was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
+  <p>VALORANT, Riot Games e as artes do jogo são marcas registradas e propriedade da Riot Games, Inc. Fontes Saira Condensed e Barlow, sob a <a href="fontes/saira-condensed-OFL.txt">SIL OFL 1.1</a>. <a href="https://github.com/codeNilson/lavava-apk/releases">Todas as versões</a>.</p>
+</footer>
+</body>
+</html>
